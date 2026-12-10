@@ -26,23 +26,28 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">Missed Call Auto Reply SMS (package <code>com.mikao.missedautoreply</code>) · Developer: Mikao · Effective 26 September 2026</p>
+<p class="meta">Missed Call Auto Reply SMS (package <code>com.mikao.missedautoreply</code>) · Developer: Mikao · Effective 10 December 2026</p>
 
 <div class="card">
-<p><strong>In short:</strong> the app works on your phone. Your calls, contacts, messages and history are kept on your device and are not uploaded to us. Two things involve the internet: ads (Google AdMob), and the optional <em>AI reply suggestions</em> feature, which is off until you turn it on.</p>
+<p><strong>In short:</strong> the app works on your phone. Your calls, contacts, messages and history are kept on your device and are not uploaded to us. Three things involve the internet: ads (Google AdMob), the optional <em>AI reply suggestions</em> feature, which is off until you turn it on, and the optional Pro purchase, which Google Play handles.</p>
 </div>
 
 <h2>What the app uses on your phone, and why</h2>
 <div class="table-wrap">
 <table>
 <tr><th>Permission / data</th><th>Why it's used</th></tr>
-<tr><td>Phone state and call log</td><td>To notice when a call rings out unanswered and read the caller's number, so your reply can be sent to them.</td></tr>
-<tr><td>Send SMS</td><td>To send the reply you wrote to the missed caller, from your own SIM. Your carrier's normal SMS rates apply.</td></tr>
-<tr><td>Receive SMS (only if you turn on "Reply to text messages")</td><td>To read the sender's number of an incoming text so it can get your reply. The app does not store or upload the content of your texts.</td></tr>
-<tr><td>Contacts (optional)</td><td>To greet callers by name and tell saved contacts apart from unknown numbers.</td></tr>
-<tr><td>Notification access (optional, WhatsApp features)</td><td>To notice missed WhatsApp calls and, if you turn on reply suggestions, to read an incoming WhatsApp message so the app can suggest replies. The app never sends a WhatsApp message by itself: a reply is sent only when you tap it.</td></tr>
+<tr><td>Phone state</td><td>To notice when a call rings out unanswered. The app does not read your call log.</td></tr>
+<tr><td>Notification access</td><td>To read the notifications of your phone app, your SMS app and WhatsApp, on your phone only:
+<ul>
+<li>the phone app's missed-call notification, to see who called you, so your reply can be prepared for them;</li>
+<li>if you turn on "Reply to text messages", an incoming text's notification, to see who sent it and to send your reply through that notification's Reply button. Senders without a phone number (banks, one-time codes, short codes) are ignored;</li>
+<li>WhatsApp notifications, to notice missed WhatsApp calls and, if you turn on reply suggestions, to suggest replies to a message.</li>
+</ul>
+The app does not store or upload the content of your messages or other notifications. It does not read the notifications of any other app.</td></tr>
+<tr><td>Contacts (optional)</td><td>To greet callers by name, tell saved contacts apart from unknown numbers, and find the number of a saved contact shown by name in a notification.</td></tr>
 <tr><td>Bluetooth connect (optional)</td><td>To know when your phone is connected to the car you chose, for "turn on while driving".</td></tr>
-<tr><td>Notifications</td><td>To tell you when a reply is sent and to show reply suggestions.</td></tr>
+<tr><td>Calendar (optional)</td><td>To know when you are in a meeting, for "turn on during meetings". Your events are only read on your phone.</td></tr>
+<tr><td>Notifications</td><td>To show your reply to a missed caller, ready to send: tapping it opens your SMS app with the message filled in, and you press Send. Also to tell you when a reply is sent and to show reply suggestions.</td></tr>
 </table>
 </div>
 <p>Your profiles, reply messages, blocked numbers, reply history (caller number or name, time, what was sent) and the replies you picked are stored only in the app's private storage on your phone. History older than 90 days is deleted automatically.</p>
@@ -58,18 +63,23 @@
 </ul>
 <p>You can turn AI suggestions off at any time in Settings › AI reply suggestions.</p>
 
+<h2>Pro purchases</h2>
+<p>Pro is bought through Google Play. We never see your card or payment details. To give you the daily AI messages that come with Pro, the app sends Google Play's purchase token to our server, which asks Google whether the purchase is valid. Our server keeps only a one-way fingerprint of the token, how long it is valid and how many AI messages were used that day, linked to the random identifier described above.</p>
+<p>If you turn on daily backup, your profiles and blocked numbers are saved to the folder you choose. If that folder belongs to a cloud storage app, that app stores the files under its own terms.</p>
+
 <h2>Advertising</h2>
-<p>The app shows ads from Google AdMob. AdMob may collect your device's advertising ID, IP address, approximate location and information about ad interactions to show and measure ads, as described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. Where required (for example in the EEA, UK and Switzerland) the app asks for your consent first, and you can change your choice in Settings › Ad privacy choices.</p>
+<p>If you have Pro, the app shows no ads. Otherwise, the app shows ads from Google AdMob. AdMob may collect your device's advertising ID, IP address, approximate location and information about ad interactions to show and measure ads, as described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. Where required (for example in the EEA, UK and Switzerland) the app asks for your consent first, and you can change your choice in Settings › Ad privacy choices.</p>
 <p>If you watch a rewarded ad for AI credits, Google sends our server a signed confirmation containing the random identifier described above, so the credits reach your app.</p>
 
 <h2>Sharing</h2>
-<p>We do not sell your data and do not share it with anyone other than the services named above (AdMob, and the AI services only if you turn AI suggestions on).</p>
+<p>We do not sell your data and do not share it with anyone other than the services named above (AdMob, Google Play to check a Pro purchase, and the AI services only if you turn AI suggestions on).</p>
 
 <h2>Keeping and deleting your data</h2>
 <ul>
 <li>Clear your reply history any time in History › Clear.</li>
 <li>Uninstalling the app deletes everything stored on your phone.</li>
-<li>To delete the AI credit record on our server, email us at the address below. The cached suggestions contain no personal identifiers.</li>
+<li>You can turn off notification access any time in your phone's Settings › Notifications › Notification access (or Device &amp; app notifications).</li>
+<li>To delete the AI credit and Pro records on our server, email us at the address below. The cached suggestions contain no personal identifiers.</li>
 </ul>
 
 <h2>Security</h2>
